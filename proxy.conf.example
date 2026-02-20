@@ -1,0 +1,31 @@
+# Digest Proxy Bridge — configuration file
+#
+# Copy this file to proxy.conf and fill in your values:
+#
+#   cp proxy.conf.example proxy.conf
+#   nano proxy.conf
+#
+# proxy.conf is listed in .gitignore and will NOT be committed to version control.
+# This example file contains only placeholders and IS safe to commit.
+
+[proxy]
+
+# --- Upstream proxy (required) ---
+
+# Hostname or IP address of your corporate/ISP proxy
+upstream_host = your.proxy.server
+
+# Port your proxy listens on
+upstream_port = 8080
+
+# Your proxy account credentials
+username = your_username
+password = your_password
+
+# --- Local bridge (optional, defaults shown) ---
+
+# Address the local bridge binds to (keep 127.0.0.1 to restrict to localhost)
+listen_host = 127.0.0.1
+
+# Port the local bridge listens on
+listen_port = 3128
